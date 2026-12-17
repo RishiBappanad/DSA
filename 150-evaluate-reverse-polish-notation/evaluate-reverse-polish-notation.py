@@ -26,10 +26,7 @@ class Solution:
                 case 2:
                     val = k * j
                 case 3:
-                    if k * j > 0:
-                        val = k // j
-                    else:
-                        val = math.ceil(k / j)
+                    val = int(k / j)
             stack.append(val)
             print(val)
         return stack[0]
